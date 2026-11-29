@@ -1,35 +1,40 @@
 ======================================================================
-                  LOGI COM - NOTES DE MISE À JOUR v1.3.9
+                  LOGI COM - NOTES DE MISE À JOUR v1.3.10
 ======================================================================
 
-Cette version 1.3.9 enrichit la Vérification de conformité fiscale des
-tiers avec l'édition directe en ligne, le contrôle NIF (DGI) et
-SIDJILCOM (CNRC), et intègre l'assistant guidé bilingue Windows 11 :
+Cette version 1.3.10 introduit le nouvel Assistant d'Importation Excel
+des Articles avec prévisualisation complète, modèle intelligent et
+guide d'utilisation bilingue intégré (Français / Arabe) :
 
 ----------------------------------------------------------------------
-🚀 NOUVEAUTÉS & AMÉLIORATIONS (v1.3.9)
+🚀 NOUVEAUTÉS & AMÉLIORATIONS (v1.3.10)
 ----------------------------------------------------------------------
-• Vérification & Conformité fiscale des tiers enrichie :
-  - Édition directe en ligne dans le tableau (Dénomination, N° RC,
-    NIF, NIS, Art. d'Imposition, NIN, N° BP, Adresse, Activité) avec
-    validation instantanée, repérage visuel des cellules à compléter
-    et passage au vert dès mise en conformité.
-  - Bouton "Vérifier NIF (DGI)" intégré (contrôle unitaire avec mise
-    à jour directe ou contrôle en lot avec barre de progression).
-  - Bouton "SIDJILCOM (CNRC)" intégré pour importer directement les
-    informations officielles du Registre de Commerce.
-• Accompagnement fluide des mises à jour sous Windows 11 :
-  - Assistant visuel bilingue (Français / Arabe) guidant pas à pas
-    l'utilisateur sur Windows 11 pour des mises à jour en toute
-    autonomie.
+• Nouvel Assistant d'Importation Excel des Articles :
+  - Lecture rapide des fichiers Excel (.xlsx, .xls) et CSV sans
+    nécessiter Microsoft Office, même lorsque le fichier est ouvert.
+  - Glisser-déposer direct du fichier et détection automatique des
+    colonnes grâce aux en-têtes.
+  - 5 vignettes récapitulatives cliquables pour filtrer les lignes
+    avant enregistrement, avec repérage visuel et diagnostic clair.
+  - Génération en un clic d'un Modèle Excel (.xlsx) intelligent avec
+    listes déroulantes issues de votre dossier et format texte pour
+    les codes et codes-barres.
+  - Gestion souple des doublons (ignorer ou mettre à jour), création
+    automatique des référentiels (Famille, Unité, Marque, Catégorie)
+    et choix Automatique / Manuel pour les codes et références.
+  - Export sélectif vers Excel des lignes à compléter pour une
+    réimportation rapide en toute autonomie.
+• Guide d'utilisation bilingue intégré (Français / Arabe) :
+  - Bouton "Guide (FR / AR)" directement accessible depuis l'assistant
+    avec bascule instantanée entre le français et l'arabe.
 
 ----------------------------------------------------------------------
 ⚡ SÉCURITÉ & PERFORMANCES
 ----------------------------------------------------------------------
-• Package de mise à jour ultra-léger optimisé pour une installation instantanée.
+• Package de mise à jour optimisé pour une installation instantanée.
 • Signature d'intégrité par scellement cryptographique SHA-256.
-• Obfuscation et durcissement du binaire principal contre la rétro-ingénierie.
-• Zéro modification des configurations réseaux et chaînes de connexion locales.
+• Protection renforcée du binaire principal.
+• Préservation intégrale des configurations réseau locales du client.
 
 ======================================================================
   CDLG Développement - Tous droits réservés

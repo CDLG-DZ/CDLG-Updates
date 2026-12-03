@@ -1,31 +1,19 @@
 ======================================================================
-                  LOGI COM - NOTES DE MISE À JOUR v1.3.12
+                  LOGI COM - NOTES DE MISE À JOUR v1.3.13
 ======================================================================
 
-Cette version 1.3.12 introduit un assistant bilingue complet de
-sauvegarde et restauration, généralise les documents scannés à
-l'ensemble de vos modules et renforce la rapidité d'affichage :
+Cette version 1.3.13 optimise la synchronisation et la fluidité de la
+gestion des Fiches de Production :
 
 ----------------------------------------------------------------------
-🚀 NOUVEAUTÉS & AMÉLIORATIONS (v1.3.12)
+🚀 AMÉLIORATIONS (v1.3.13)
 ----------------------------------------------------------------------
-• Nouvel assistant bilingue Sauvegarde & Restauration (FR / عربي) :
-  - Pack compressé unique (.zip) regroupant l'exercice et les
-    documents scannés, avec vérification automatique d'intégrité.
-  - Sauvegarde fluide vers le Bureau, clé USB, dossier synchronisé ou
-    depuis un poste réseau.
-  - Mode Cabinet Comptable multi-dossiers : restauration autorisée
-    même si le code dossier diffère (sur exercice identique), avec
-    copie de sécurité obligatoire avant toute restauration.
-• Extension complète des Documents scannés (Archive électronique) :
-  - Studio de numérisation, import PDF/images, glisser-déposer, aperçu
-    unifié et impression directe désormais disponibles dans les Ventes,
-    la Trésorerie et les Tiers (en plus des Achats).
-• Fluidité, Stock Temps Réel & Performances accrues :
-  - Option Stock Temps Réel pour un calcul instantané des disponibilités
-    dans vos ventes et transferts.
-  - Ouverture accélérée des listes (Ventes, Achats, Trésorerie,
-    Transferts, Production) et outil d'optimisation intelligente.
+• Fiches de Production :
+  - Synchronisation instantanée et fluide de la liste des fiches de
+    production et de leurs lignes de consommation après chaque ajout
+    ou modification.
+  - Chargement ciblé à la demande des matières consommées pour une
+    réactivité optimale.
 
 ----------------------------------------------------------------------
 ⚡ SÉCURITÉ & PERFORMANCES

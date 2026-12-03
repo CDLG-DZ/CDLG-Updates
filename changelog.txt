@@ -1,39 +1,36 @@
 ======================================================================
-                  LOGI COM - NOTES DE MISE À JOUR v1.3.11
+                  LOGI COM - NOTES DE MISE À JOUR v1.3.12
 ======================================================================
 
-Cette version 1.3.11 apporte de nouvelles fenêtres modernisées et
-bilingues (Français / Arabe) pour accélérer la saisie quotidienne de
-vos dossiers, dépôts, comptes de trésorerie, articles et tiers :
+Cette version 1.3.12 introduit un assistant bilingue complet de
+sauvegarde et restauration, généralise les documents scannés à
+l'ensemble de vos modules et renforce la rapidité d'affichage :
 
 ----------------------------------------------------------------------
-🚀 NOUVEAUTÉS & AMÉLIORATIONS (v1.3.11)
+🚀 NOUVEAUTÉS & AMÉLIORATIONS (v1.3.12)
 ----------------------------------------------------------------------
-• Ajout rapide d'Articles et de Tiers dans les documents :
-  - Création instantanée d'un nouvel article, fournisseur ou client
-    directement depuis les documents d'Achat, d'Importation (option
-    Importation précochée) et de Vente, avec sélection automatique.
-  - Touche '+' depuis une recherche pour pré-remplir la désignation
-    ou la dénomination, et touche F2 pour déplier les options avancées
-    (tarifs, stock, banque, localisation, commercial).
-  - Interface bilingue (FR / عربي), import CNRC, aide HTML intégrée
-    et mémorisation de la position et des préférences par poste.
-• Accès direct au Tiers depuis le ruban (Achats & Ventes) :
-  - Un clic sur le bouton Tiers ouvre directement la fiche du tiers
-    sélectionné dans le document, ou la liste complète s'il est vide.
-• Nouvelle gestion bilingue des Comptes de trésorerie :
-  - Interface liste + fiche détaillée avec recherche instantanée,
-    bascule Français / Arabe sauvegardée par poste et aide intégrée.
-• Nouvelles fiches Dossier et Dépôt modernisées :
-  - Présentation en onglets, import CNRC, contrôle guidé du NIF/NIS,
-    sélection Wilaya/Commune et chemin des rapports préconfiguré.
-  - Optimisation automatique des logos et fonds A4 pour un chargement
-    réseau plus rapide et des éditions PDF plus légères.
+• Nouvel assistant bilingue Sauvegarde & Restauration (FR / عربي) :
+  - Pack compressé unique (.zip) regroupant l'exercice et les
+    documents scannés, avec vérification automatique d'intégrité.
+  - Sauvegarde fluide vers le Bureau, clé USB, dossier synchronisé ou
+    depuis un poste réseau.
+  - Mode Cabinet Comptable multi-dossiers : restauration autorisée
+    même si le code dossier diffère (sur exercice identique), avec
+    copie de sécurité obligatoire avant toute restauration.
+• Extension complète des Documents scannés (Archive électronique) :
+  - Studio de numérisation, import PDF/images, glisser-déposer, aperçu
+    unifié et impression directe désormais disponibles dans les Ventes,
+    la Trésorerie et les Tiers (en plus des Achats).
+• Fluidité, Stock Temps Réel & Performances accrues :
+  - Option Stock Temps Réel pour un calcul instantané des disponibilités
+    dans vos ventes et transferts.
+  - Ouverture accélérée des listes (Ventes, Achats, Trésorerie,
+    Transferts, Production) et outil d'optimisation intelligente.
 
 ----------------------------------------------------------------------
 ⚡ SÉCURITÉ & PERFORMANCES
 ----------------------------------------------------------------------
-• Package de mise à jour optimisé pour une installation instantanée.
+• Package de mise à jour optimisé incluant les bibliothèques PDF.
 • Signature d'intégrité par scellement cryptographique SHA-256.
 • Protection renforcée du binaire principal.
 • Préservation intégrale des configurations réseau locales du client.

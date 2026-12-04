@@ -203,13 +203,13 @@
         <div class="header-main">
             <!-- Français -->
             <div class="lang-fr">
-                <span class="badge">Mise à jour v2.0.0</span>
+                <span class="badge">Mise à jour v2.0.1</span>
                 <h1>LOGI COMPTA — Notes de Version</h1>
-                <p class="subtitle">Comptabilité Générale, États Financiers & Moteur CDLG v2.0</p>
+                <p class="subtitle">Comptabilité Générale, États Financiers &amp; Moteur CDLG v2.0</p>
             </div>
             <!-- Arabe -->
             <div class="lang-ar">
-                <span class="badge">تحديث البرنامج v2.0.0</span>
+                <span class="badge">تحديث البرنامج v2.0.1</span>
                 <h1>لوجي كومبتا (LOGI COMPTA) — تفاصيل الإصدار الجديد</h1>
                 <p class="subtitle">المحاسبة العامة، القوائم المالية ونظام CDLG المعتمد v2.0</p>
             </div>
@@ -220,6 +220,76 @@
             <button type="button" class="lang-btn active" id="btn-fr" onclick="setLanguage('fr')">🇫🇷 Français</button>
             <button type="button" class="lang-btn" id="btn-ar" onclick="setLanguage('ar')">🇩🇿 العربية</button>
         </div>
+    </div>
+
+    <!-- ========== VERSION 2.0.1 ========== -->
+    <div style="margin: 14px 0 8px 0;">
+        <span class="badge">
+            <span class="lang-fr">Version 2.0.1 — Décembre 2026</span>
+            <span class="lang-ar">الإصدار 2.0.1 — ديسمبر 2026</span>
+        </span>
+    </div>
+
+    <!-- Section 1 : Nouveautés & Fonctionnalités Métier (Vert) -->
+    <div class="card c-green">
+        <div class="card-header-line">
+            <div class="card-title c-green">
+                <span class="lang-fr">✨ Nouveautés &amp; Fonctionnalités Métier</span>
+                <span class="lang-ar">✨ المستجدات والوظائف المحاسبية</span>
+            </div>
+            <span class="legend-tag cat-green">
+                <span class="lang-fr">Importation Excel</span>
+                <span class="lang-ar">الاستيراد من Excel</span>
+            </span>
+        </div>
+
+        <ul class="lang-fr">
+            <li><strong>Nouveau module d'importation des pièces comptables depuis Excel :</strong> Importez vos écritures en toute fluidité depuis le modèle officiel à 63 colonnes ou depuis vos exports LOGI-COM (Pièces et feuille Tiers), sans nécessiter l'installation de Microsoft Excel.</li>
+            <li><strong>Rapprochement intelligent des Tiers :</strong> Reconnaissance automatique de vos clients et fournisseurs existants par NIF, RC, AI ou dénomination, avec création automatique des nouveaux tiers sans doublon.</li>
+            <li><strong>Équilibrage transparent des micro-écarts d'arrondi :</strong> Compensation automatique des micro-écarts inférieurs à 0,10 avec indication précise du montant et du compte ajusté dans le diagnostic.</li>
+            <li><strong>Génération automatique du modèle Excel :</strong> Ouverture immédiate du modèle officiel, avec création automatique prête à l'emploi dès la ligne 3 s'il n'est pas encore présent sur le poste.</li>
+        </ul>
+
+        <ul class="lang-ar">
+            <li><strong>وحدة جديدة لاستيراد السندات المحاسبية من Excel :</strong> استيراد سريع وسلس للقيود انطلاقاً من النموذج الرسمي (63 عموداً) أو من ملفات التصدير القادمة من LOGI-COM (القيود وورقة المتعاملين)، دون الحاجة لتثبيت برنامج Excel.</li>
+            <li><strong>ربط ذكي للمتعاملين :</strong> تعرف تلقائي على الزبائن والموردين الموجودين عبر NIF أو RC أو AI أو التسمية، مع إنشاء المتعاملين الجدد تلقائياً دون تكرار.</li>
+            <li><strong>توازن شفاف لفوارق التقريب الطفيفة :</strong> تعويض آلي للفوارق الأقل من 0,10 مع إظهار القيمة الدقيقة والحساب المعدَّل بكل وضوح في عمود التشخيص.</li>
+            <li><strong>إنشاء تلقائي لنموذج Excel :</strong> فتح فوري للنموذج الرسمي، مع إنشائه تلقائياً وجاهزاً للإدخال ابتداءً من السطر 3 في حال عدم توفره على الجهاز.</li>
+        </ul>
+    </div>
+
+    <!-- Section 2 : Ergonomie, Affichage & Confort (Bleu) -->
+    <div class="card c-blue">
+        <div class="card-header-line">
+            <div class="card-title c-blue">
+                <span class="lang-fr">⚡ Ergonomie, Affichage &amp; Confort</span>
+                <span class="lang-ar">⚡ السلاسة، العرض وراحة الاستخدام</span>
+            </div>
+            <span class="legend-tag cat-blue">
+                <span class="lang-fr">Confort &amp; Bilingue</span>
+                <span class="lang-ar">الراحة واللغتين</span>
+            </span>
+        </div>
+
+        <ul class="lang-fr">
+            <li><strong>Interface bilingue Français / Arabe (Alt+L) &amp; Aide intégrée (F1) :</strong> Basculez instantanément entre le français et l'arabe dans le module d'importation Excel et consultez à tout moment le guide d'aide intégré.</li>
+            <li><strong>Affichage épuré et exploration rapide des écritures :</strong> Espace maximal dédié à la liste des pièces grâce au panneau de détail à la demande (bouton <em>Détail</em> sur chaque ligne), suivi en direct avec les flèches <em>↑ / ↓</em> et dépliage rapide par <em>+</em>.</li>
+            <li><strong>Vignettes de filtrage instantané :</strong> Filtrez en un clic vos pièces valides, ajustées, en doublon ou à vérifier, et exportez ou imprimez vos aperçus directement.</li>
+        </ul>
+
+        <ul class="lang-ar">
+            <li><strong>واجهة ثنائية اللغة فرنسي / عربي (Alt+L) ودليل مساعدة مدمج (F1) :</strong> تبديل فوري بين العربية والفرنسية داخل وحدة الاستيراد مع دليل استخدام مفصل ومتاح في أي وقت.</li>
+            <li><strong>عرض مريح وتصفح سريع لتفاصيل القيود :</strong> مساحة عرض كاملة لقائمة السندات مع زر <em>التفاصيل</em> في كل سطر ومتابعة فورية للتفاصيل عند التنقل بالأسهم <em>↑ / ↓</em> أو التوسيع المباشر عبر <em>+</em>.</li>
+            <li><strong>بطاقات تصفية فورية :</strong> فرز السندات الصالحة أو المُعدَّلة أو المكررة بنقرة واحدة مع إمكانية التصدير والطباعة المباشرة.</li>
+        </ul>
+    </div>
+
+    <!-- ========== VERSION 2.0.0 ========== -->
+    <div style="margin: 18px 0 8px 0;">
+        <span class="badge" style="background: linear-gradient(135deg, #64748b, #475569);">
+            <span class="lang-fr">Version 2.0.0</span>
+            <span class="lang-ar">الإصدار 2.0.0</span>
+        </span>
     </div>
 
     <!-- Section 1 : Fonctions Comptables & Migration (Vert) -->

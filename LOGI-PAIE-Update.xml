@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item>
-    <version>1.0.6</version>
-    <url>https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v1.0.6-paie/LOGI-PAIE_v1.0.6.zip</url>
+    <version>1.0.8</version>
+    <url>https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v1.0.8-paie/LOGI-PAIE_v1.0.8.zip</url>
     <changelog>https://cdlg-dz.github.io/CDLG-Updates/changelog-paie.html</changelog>
     <mandatory>false</mandatory>
-    <checksum algorithm="SHA256">DBA21C2D3A5E81BC8A6966D628EDC801EDCBCF2C7544BDE6D9EEA4BA17B27ADD</checksum>
+    <checksum algorithm="SHA256">A6F90A930342CBFA97DF3575140003CEEDCAC7531F68FBB4B6D7D6DAD11C0F29</checksum>
 </item>

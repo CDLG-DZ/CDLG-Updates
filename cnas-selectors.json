@@ -1,0 +1,111 @@
+{
+  "UrlPortail": "https://teledeclaration.cnas.dz/",
+  "PopupConnexionFermer": [
+    "css:.ui-dialog-titlebar-close, .modal .close, button.close, a.close, [data-dismiss='modal'], [aria-label='Close']",
+    "/html/body/form/div/div[2]/div/div/div/div[2]/div/div/div/a",
+    "//a[normalize-space()='×' or normalize-space()='X'] | //button[normalize-space()='×' or normalize-space()='X']"
+  ],
+  "ChampLogin": [
+    "//input[contains(@placeholder, 'utilisateur') or contains(@placeholder, 'Utilisateur')]",
+    "//*[contains(normalize-space(), 'utilisateur')]/following::input[not(@type='hidden') and not(@type='password')][1]"
+  ],
+  "ChampMotDePasse": [
+    "css:input[type='password']",
+    "//input[contains(@placeholder, 'Mot de passe') or contains(@placeholder, 'mot de passe')]",
+    "//*[contains(normalize-space(), 'Mot de passe')]/following::input[not(@type='hidden')][1]"
+  ],
+  "PopupsAccueilFermer": [
+    "//button[contains(normalize-space(), 'Lu et approuvé') or contains(normalize-space(), 'تمت') or contains(normalize-space(), 'Fermer')]",
+    "//a[contains(normalize-space(), 'Lu et approuvé') or contains(normalize-space(), 'تمت') or contains(normalize-space(), 'Fermer')]",
+    "css:.ui-dialog-titlebar-close, .modal .close, button.close, [data-dismiss='modal']"
+  ],
+  "BoutonSuivantWizard": [
+    "css:#wp_next",
+    "css:button.ui-wizard-nav-next",
+    "//button[@id='wp_next']",
+    "//button[.//span[normalize-space()='Suivant']]"
+  ],
+  "ChampEffectifR22": [
+    "//*[contains(normalize-space(), 'R22')]/ancestor::div[.//*[contains(normalize-space(), 'Effectif')]][1]//*[contains(normalize-space(), 'Effectif')]/following::input[not(@type='hidden')][1]",
+    "//*[contains(normalize-space(), 'Effectif')]/following::input[not(@type='hidden')][1]"
+  ],
+  "ChampAssietteR22": [
+    "//input[@id='repeatNAT:0:input_assiette_input']",
+    "//*[contains(normalize-space(), 'R22')]/ancestor::div[.//*[contains(normalize-space(), 'Assiette')]][1]//*[contains(normalize-space(), 'Assiette')]/following::input[not(@type='hidden')][1]",
+    "//*[contains(normalize-space(), 'Assiette')]/following::input[not(@type='hidden')][1]"
+  ],
+  "BoutonChargerAbattement": [
+    "css:#btnChargement",
+    "//button[@id='btnChargement']",
+    "//button[contains(@onclick, 'dlgFormatFichier')]",
+    "//button[.//span[normalize-space()='Charger']]"
+  ],
+  "InputFichierAbattement": [
+    "css:#uploadFileDlg_input",
+    "//input[@id='uploadFileDlg_input']",
+    "//div[contains(@id, 'uploadFileDlg')]//input[@type='file']",
+    "css:input[type='file'][name*='uploadFile']"
+  ],
+  "BoutonActualiserAbattement": [
+    "css:#btnActualiser",
+    "//button[@id='btnActualiser']",
+    "//button[.//span[normalize-space()='Actualiser']]"
+  ],
+  "BoutonAjouterMouvement": [
+    "css:#fdac button[onclick*='dialogajoems']",
+    "//form[@id='fdac']//button[.//span[normalize-space()='Ajouter un mouvement']]",
+    "//button[contains(@onclick, 'dialogajoems')]",
+    "//button[contains(normalize-space(), 'Ajouter un mouvement')]"
+  ],
+  "PopupMouvementDialog": [
+    "//div[@id='frmEMS:dialog_ajoems']",
+    "//div[contains(@id, 'dialog_ajoems') and contains(@class, 'ui-dialog')]",
+    "//div[@role='dialog' and .//span[contains(normalize-space(), 'MOUVEMENT')]]"
+  ],
+  "PopupMouvementFermer": [
+    "//div[@id='frmEMS:dialog_ajoems']//a[contains(@class, 'ui-dialog-titlebar-close')]",
+    "//div[contains(@id, 'dialog_ajoems')]//a[contains(@class, 'ui-dialog-titlebar-close')]",
+    "css:.ui-dialog[aria-hidden='false'] a.ui-dialog-titlebar-close"
+  ],
+  "BoutonOptionSortie": [
+    "//div[@id='frmEMS:typeEMS']/div[normalize-space()='Sortie']",
+    "//div[contains(@id, 'typeEMS')]/div[contains(normalize-space(), 'Sortie')]",
+    "//div[contains(@class, 'ui-selectonebutton')]/div[contains(normalize-space(), 'Sortie')]"
+  ],
+  "ChampNss": [
+    "//input[@id='frmEMS:numss']",
+    "//input[contains(@id, ':numss')]",
+    "//div[contains(@id, 'dialog_ajoems')]//input[contains(@class, 'ui-inputmask') and not(@disabled)]"
+  ],
+  "ChampDateNaissance": [
+    "//input[@id='frmEMS:dnais_input']",
+    "//input[contains(@id, ':dnais_input')]",
+    "//div[contains(@id, 'infoEMS')]//label[contains(normalize-space(), 'naissance')]/ancestor::div[contains(@class, 'row')][1]//input"
+  ],
+  "ChampNom": [
+    "//div[@id='frmEMS:infoEMS']//label[contains(normalize-space(), 'Nom')]/ancestor::div[contains(@class, 'row')][1]//input",
+    "//div[contains(@id, 'infoEMS')]//input[1]"
+  ],
+  "ChampDateMouvement": [
+    "//input[@id='frmEMS:mvt_input']",
+    "//input[contains(@id, ':mvt_input')]",
+    "//div[contains(@id, 'dialog_ajoems')]//input[contains(@class, 'hasDatepicker') and not(@disabled)]"
+  ],
+  "BoutonValiderMouvement": [
+    "//button[@id='frmEMS:btn_add']",
+    "//button[contains(@id, ':btn_add')]",
+    "//div[contains(@id, 'dialog_ajoems')]//button[@type='submit' or .//span[normalize-space()='Ajouter']]"
+  ],
+  "MessagesPopupMouvement": [
+    "//div[@id='frmEMS:ajoemspanel_content']/div[contains(@class, 'ui-messages')]//span[contains(@class, 'ui-messages-warn-summary') or contains(@class, 'ui-messages-error-summary')]",
+    "//div[contains(@id, 'dialog_ajoems')]//div[contains(@class, 'ui-messages')]//li"
+  ],
+  "MessagesEcranDac": [
+    "//div[@id='detaildac_content']/div[contains(@class, 'ui-messages')]//span[contains(@class, 'ui-messages-info-summary') or contains(@class, 'ui-messages-warn-summary') or contains(@class, 'ui-messages-error-summary')]",
+    "css:#growneant_container .ui-growl-title"
+  ],
+  "BoutonValiderDac": [
+    "//button[contains(normalize-space(), 'Valider la DAC') or contains(normalize-space(), 'Valider')]",
+    "/html/body/div[2]/div[2]/div/div[2]/div/form[2]/div[1]/div[2]/div[3]/div[1]/div/div/center/div/button"
+  ]
+}

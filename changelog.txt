@@ -1,26 +1,34 @@
 ======================================================================
-                  LOGI COM - NOTES DE MISE À JOUR v1.3.14
+                  LOGI COM - NOTES DE MISE À JOUR v1.3.15
 ======================================================================
 
-Cette version 1.3.14 généralise l'impression sur l'ensemble du Tableau
-de bord et rend la navigation dans Cohérence Stock encore plus directe :
+Cette version 1.3.15 introduit la gestion complète des emballages et
+consignes en vente, une nouvelle fenêtre de règlement ERP bilingue et
+4 nouveaux modèles d'impression professionnels :
 
 ----------------------------------------------------------------------
-🚀 NOUVEAUTÉS & AMÉLIORATIONS (v1.3.14)
+🚀 NOUVEAUTÉS & AMÉLIORATIONS (v1.3.15)
 ----------------------------------------------------------------------
-• Impression généralisée sur le Tableau de bord :
-  - Ajout du bouton Imprimer (aperçu A4 Paysage avec en-tête société)
-    dans le panneau Cohérence Stock, les Alertes d'échéance et la
-    fenêtre Tiers Non Conformes (raccourci Ctrl+P).
-• Navigation directe depuis Cohérence Stock :
-  - Un double-clic sur un écart ou un stock négatif ouvre directement
-    la Fiche de Stock de l'article (filtrée sur le dépôt et le lot)
-    pour un traitement immédiat.
+• Gestion complète des Emballages & Consignes en Vente :
+  - Gestion directe sur une seule ligne (emballage, brut, tare, net,
+    prix emballage, consigné ou vendu, total consigne) avec fenêtre
+    bilingue dédiée et ajout rapide.
+• Nouvelle fenêtre Règlement, Encaissement & Décaissement :
+  - Interface ERP bilingue (FR / AR) avec 3 indicateurs temps réel
+    (Ancien Solde, Montant Réglé, Nouveau Solde), avances tiers,
+    calcul de monnaie à rendre en espèces et lettrage fluide.
+• 4 nouveaux modèles d'impression bilingues (FR / AR) :
+  - Vente Comptoir Emballage & Consigne (A4 et A5)
+  - Bon de Règlement ERP Pro (A4)
+  - Reçu de Règlement Comptoir (A5)
+• Articles hors stock disponibles directement en Vente.
+• Export comptable Excel amélioré : confirmation de succès avant
+  ouverture et compatibilité totale Excel / WPS Office / LibreOffice.
+• Recherche instantanée dans la Liste des Colonnes des grilles.
 
 ----------------------------------------------------------------------
 ⚡ SÉCURITÉ & PERFORMANCES
 ----------------------------------------------------------------------
-• Package de mise à jour optimisé incluant les bibliothèques PDF.
 • Signature d'intégrité par scellement cryptographique SHA-256.
 • Protection renforcée du binaire principal.
 • Préservation intégrale des configurations réseau locales du client.

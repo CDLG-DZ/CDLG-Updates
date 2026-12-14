@@ -1,30 +1,31 @@
 ======================================================================
-                  LOGI COM - NOTES DE MISE À JOUR v1.3.15
+                  LOGI COM - NOTES DE MISE À JOUR v1.3.16
 ======================================================================
 
-Cette version 1.3.15 introduit la gestion complète des emballages et
-consignes en vente, une nouvelle fenêtre de règlement ERP bilingue et
-4 nouveaux modèles d'impression professionnels :
+Cette version 1.3.16 introduit la gestion complète des taxes spécifiques
+et parafiscales en vente, ainsi que plusieurs améliorations d'ergonomie :
 
 ----------------------------------------------------------------------
-🚀 NOUVEAUTÉS & AMÉLIORATIONS (v1.3.15)
+🚀 NOUVEAUTÉS & AMÉLIORATIONS (v1.3.16)
 ----------------------------------------------------------------------
-• Gestion complète des Emballages & Consignes en Vente :
-  - Gestion directe sur une seule ligne (emballage, brut, tare, net,
-    prix emballage, consigné ou vendu, total consigne) avec fenêtre
-    bilingue dédiée et ajout rapide.
-• Nouvelle fenêtre Règlement, Encaissement & Décaissement :
-  - Interface ERP bilingue (FR / AR) avec 3 indicateurs temps réel
-    (Ancien Solde, Montant Réglé, Nouveau Solde), avances tiers,
-    calcul de monnaie à rendre en espèces et lettrage fluide.
-• 4 nouveaux modèles d'impression bilingues (FR / AR) :
-  - Vente Comptoir Emballage & Consigne (A4 et A5)
-  - Bon de Règlement ERP Pro (A4)
-  - Reçu de Règlement Comptoir (A5)
-• Articles hors stock disponibles directement en Vente.
-• Export comptable Excel amélioré : confirmation de succès avant
-  ouverture et compatibilité totale Excel / WPS Office / LibreOffice.
-• Recherche instantanée dans la Liste des Colonnes des grilles.
+• Gestion des Taxes Spécifiques & Parafiscales (FR / عربي) :
+  - Référentiel paramétrable par dossier (taxe de séjour, fixe par
+    unité, forfait par ligne ou pourcentage sur Net HT), avec choix du
+    régime TVA (soumise à TVA ou hors TVA) et compte comptable dédié.
+• Association aux articles & personnalisation en Vente :
+  - Rattachement des taxes par défaut sur chaque fiche article ou
+    prestation (y compris en ajout rapide).
+  - Application automatique sur tous les documents de vente, réglage
+    ponctuel par ligne (Alt+T), calcul fiscal complet jusqu'au Net à
+    Payer et conservation figée de l'historique.
+• Reprise automatique lors des transformations de documents :
+  - Transfert fidèle des taxes spécifiques lors des transformations
+    (Devis → Commande → Bon de Livraison → Facture / Avoir).
+• Ruban Vente épuré & affichage conditionnel :
+  - Menu déroulant unique Article / Emballage / Taxe et masquage
+    automatique des totaux de taxes à zéro.
+• Réinitialisation instantanée de la mise en page en Vente sans
+  fermer la fenêtre.
 
 ----------------------------------------------------------------------
 ⚡ SÉCURITÉ & PERFORMANCES

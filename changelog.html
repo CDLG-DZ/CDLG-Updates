@@ -205,13 +205,13 @@
         <div class="header-main">
             <!-- Français -->
             <div class="lang-fr">
-                <span class="badge">Mise à jour v1.3.15</span>
+                <span class="badge">Mise à jour v1.3.17</span>
                 <h1>LOGI COM — Notes de Version</h1>
                 <p class="subtitle">Déploiement officiel et optimisations certifiées CDLG</p>
             </div>
             <!-- Arabe -->
             <div class="lang-ar">
-                <span class="badge">تحديث البرنامج v1.3.15</span>
+                <span class="badge">تحديث البرنامج v1.3.17</span>
                 <h1>لوجي كوم (LOGI COM) — تفاصيل الإصدار الجديد</h1>
                 <p class="subtitle">التوزيع الرسمي والتحسينات المعتمدة من شركة CDLG للبرمجيات</p>
             </div>
@@ -222,6 +222,116 @@
             <button type="button" class="lang-btn active" id="btn-fr" onclick="setLanguage('fr')">🇫🇷 Français</button>
             <button type="button" class="lang-btn" id="btn-ar" onclick="setLanguage('ar')">🇩🇿 العربية</button>
         </div>
+    </div>
+
+    <!-- ==================== VERSION 1.3.17 ==================== -->
+    <div style="margin: 10px 0 6px 0;">
+        <span class="badge">v1.3.17</span>
+    </div>
+
+    <!-- Section 1 : Fonctions Métier & Options (Vert) -->
+    <div class="card c-green">
+        <div class="card-header-line">
+            <div class="card-title c-green">
+                <span class="lang-fr">🚀 Nouveautés &amp; Fonctionnalités Métier</span>
+                <span class="lang-ar">🚀 الميزات والخيارات التجارية الجديدة</span>
+            </div>
+            <span class="legend-tag cat-green">
+                <span class="lang-fr">Options Métier</span>
+                <span class="lang-ar">خيارات تجارية</span>
+            </span>
+        </div>
+
+        <ul class="lang-fr">
+            <li><strong>Taxes Spécifiques &amp; Parafiscales sur les Achats :</strong> Prise en charge complète des taxes spécifiques et parafiscales sur vos documents d'achat (application automatique selon la fiche article, personnalisation par ligne via <code>Alt+T</code>, respect du régime soumis ou hors TVA et conservation de l'historique).</li>
+            <li><strong>Intégration au coût d'achat :</strong> Option paramétrable sur chaque taxe spécifique pour l'inclure ou non dans le calcul du coût d'achat des produits (taxes non récupérables).</li>
+            <li><strong>Passerelle Comptable Excel enrichie (Achats &amp; Ventes) :</strong> Intégration des taxes spécifiques (soumises à TVA et hors TVA) dans le paramétrage des documents et lors de la génération des écritures comptables vers Excel, avec garantie d'équilibre Débit = Crédit.</li>
+        </ul>
+
+        <ul class="lang-ar">
+            <li><strong>الضرائب الخاصة وشبه الجبائية في المشتريات :</strong> دعم شامل للضرائب الخاصة وشبه الجبائية في وثائق الشراء (تطبيق تلقائي حسب بطاقة المادة، تعديل فوري لكل سطر عبر <code>Alt+T</code>، احترام نظام الإخضاع للـ TVA أو خارج الرسم وحفظ الأرشيف).</li>
+            <li><strong>الإدراج في تكلفة الشراء :</strong> خيار قابل للإعداد لكل ضريبة خاصة لإدراجها ضمن تكلفة شراء المواد (للضرائب غير المسترجعة) أو استثنائها.</li>
+            <li><strong>بوابة التصدير المحاسبي إلى Excel (المشتريات والمبيعات) :</strong> إدماج الضرائب الخاصة (الخاضعة للـ TVA وخارج الرسم) في إعدادات الوثائق وتوليد القيود المحاسبية نحو Excel مع ضمان توازن المدين والدائن.</li>
+        </ul>
+    </div>
+
+    <!-- Section 2 : Ergonomie & Confort d'usage (Bleu) -->
+    <div class="card c-blue">
+        <div class="card-header-line">
+            <div class="card-title c-blue">
+                <span class="lang-fr">🎨 Ergonomie, Affichage &amp; Confort</span>
+                <span class="lang-ar">🎨 سهولة الاستخدام والعرض</span>
+            </div>
+            <span class="legend-tag cat-blue">
+                <span class="lang-fr">Interface</span>
+                <span class="lang-ar">واجهة المستخدم</span>
+            </span>
+        </div>
+
+        <ul class="lang-fr">
+            <li><strong>Menu Produits unifié en Achat &amp; modification directe (<code>F8</code>) :</strong> Regroupement de <em>Liste des produits</em> (<code>F7</code>), <em>Modifier le produit</em> (<code>F8</code>) et <em>Taxes Spécifiques</em> dans un menu déroulant unique, permettant de modifier directement un article sélectionné depuis une facture d'achat sans repasser par le catalogue.</li>
+            <li><strong>Paramétrage comptable harmonisé :</strong> Classement logique et aligné des rubriques de taxes pour les documents d'achat et de vente, et présentation épurée du référentiel des taxes spécifiques.</li>
+        </ul>
+
+        <ul class="lang-ar">
+            <li><strong>قائمة مواد موحدة في المشتريات وتعديل مباشر (<code>F8</code>) :</strong> تجميع خيارات <em>قائمة المواد</em> (<code>F7</code>) و<em>تعديل المادة</em> (<code>F8</code>) و<em>الضرائب الخاصة</em> في قائمة منسدلة واحدة، مع إمكانية تعديل بطاقة المادة المختارة مباشرة من فاتورة الشراء.</li>
+            <li><strong>تناسق إعدادات الوثائق المحاسبية :</strong> ترتيب منطقي وموحّد لبنود الضرائب في وثائق الشراء والبيع، وعرض أكثر بساطة لمرجع الضرائب الخاصة.</li>
+        </ul>
+    </div>
+
+    <!-- ==================== VERSION 1.3.16 ==================== -->
+    <div style="margin: 10px 0 6px 0;">
+        <span class="badge">v1.3.16</span>
+    </div>
+
+    <!-- Section 1 : Fonctions Métier & Options (Vert) -->
+    <div class="card c-green">
+        <div class="card-header-line">
+            <div class="card-title c-green">
+                <span class="lang-fr">🚀 Nouveautés & Fonctionnalités Métier</span>
+                <span class="lang-ar">🚀 الميزات والخيارات التجارية الجديدة</span>
+            </div>
+            <span class="legend-tag cat-green">
+                <span class="lang-fr">Options Métier</span>
+                <span class="lang-ar">خيارات تجارية</span>
+            </span>
+        </div>
+
+        <ul class="lang-fr">
+            <li><strong>Gestion des Taxes Spécifiques &amp; Parafiscales (FR / عربي) :</strong> Nouveau référentiel paramétrable par dossier (taxe de séjour, taxe fixe par unité, forfait par ligne ou pourcentage sur le Net HT), avec choix du régime TVA (<em>soumise à TVA</em> ou <em>hors TVA</em>) et compte comptable dédié.</li>
+            <li><strong>Association aux articles &amp; personnalisation en Vente :</strong> Rattachement d'une ou plusieurs taxes par défaut sur chaque fiche article ou prestation (y compris en ajout rapide), application automatique sur tous vos documents de vente, consultation et ajustement ponctuel par ligne (<code>Alt+T</code>), calcul fiscal complet jusqu'au Net à Payer et conservation figée de l'historique.</li>
+            <li><strong>Reprise automatique lors des transformations de documents :</strong> Transfert intégral et fidèle des taxes spécifiques lors de la transformation de vos documents commerciaux (<em>Devis → Commande → Bon de Livraison → Facture / Avoir</em>).</li>
+        </ul>
+
+        <ul class="lang-ar">
+            <li><strong>تسيير الضرائب الخاصة وشبه الجبائية (فرنسي / عربي) :</strong> مرجع جديد قابل للإعداد لكل ملف (رسم الإقامة، ضريبة ثابتة لكل وحدة، مبلغ جزافي للسطر أو نسبة مئوية على الصافي خارج الرسم)، مع اختيار النظام الجبائي (<em>خاضعة للرسم على القيمة المضافة TVA</em> أو <em>خارج الرسم</em>) والحساب المحاسبي المخصص.</li>
+            <li><strong>ربط الضرائب بالمواد والتخصيص أثناء البيع :</strong> إسناد ضريبة أو أكثر افتراضياً لكل مادة أو خدمة (بما في ذلك الإضافة السريعة)، وتطبيقها تلقائياً على جميع وثائق البيع مع إمكانية المعاينة والتعديل الفوري لكل سطر (<code>Alt+T</code>)، وحساب جبائي دقيق وصولاً إلى الصافي للدفع مع حفظ القيم المطبقة بشكل ثابت في الأرشيف.</li>
+            <li><strong>النقل التلقائي عند تحويل الوثائق التجارية :</strong> تحويل شامل ودقيق للضرائب الخاصة عند تحويل وثائق البيع (<em>عرض سعر ← طلبية ← وصل تسليم ← فاتورة / فاتورة إلغاء</em>).</li>
+        </ul>
+    </div>
+
+    <!-- Section 2 : Ergonomie & Confort d'usage (Bleu) -->
+    <div class="card c-blue">
+        <div class="card-header-line">
+            <div class="card-title c-blue">
+                <span class="lang-fr">🎨 Ergonomie, Affichage & Confort</span>
+                <span class="lang-ar">🎨 سهولة الاستخدام والعرض</span>
+            </div>
+            <span class="legend-tag cat-blue">
+                <span class="lang-fr">Interface</span>
+                <span class="lang-ar">واجهة المستخدم</span>
+            </span>
+        </div>
+
+        <ul class="lang-fr">
+            <li><strong>Ruban Vente épuré &amp; affichage conditionnel :</strong> Regroupement clair de <em>Article</em>, <em>Emballage</em> et <em>Taxe</em> dans un menu déroulant unique, et affichage automatique des totaux de taxes spécifiques uniquement lorsqu'ils sont utilisés.</li>
+            <li><strong>Réinitialisation instantanée de la mise en page :</strong> Restauration immédiate de l'agencement par défaut en Vente d'un seul clic, sans avoir besoin de fermer la fenêtre.</li>
+        </ul>
+
+        <ul class="lang-ar">
+            <li><strong>شريط مبيعات منظّم وعرض ذكي :</strong> تجميع واضح لخيارات <em>المادة</em> و<em>التغليف</em> و<em>الضريبة</em> ضمن قائمة منسدلة موحدة، وإظهار إجماليات الضرائب الخاصة تلقائياً فقط عند استخدامها في الوثيقة.</li>
+            <li><strong>استعادة فورية لتخطيط النافذة :</strong> إرجاع الترتيب الافتراضي لأعمدة وحقول نافذة البيع بنقرة واحدة دون الحاجة إلى إغلاق النافذة.</li>
+        </ul>
     </div>
 
     <!-- ==================== VERSION 1.3.15 ==================== -->

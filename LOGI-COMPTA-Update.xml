@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <item>
-    <version>2.0.5</version>
-    <url>https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v2.0.5/LOGI-COMPTA_v2.0.5.zip</url>
+    <version>2.0.6</version>
+    <url>https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v2.0.6/LOGI-COMPTA_v2.0.6.zip</url>
     <changelog>https://cdlg-dz.github.io/CDLG-Updates/changelog-compta.html</changelog>
     <mandatory>false</mandatory>
-    <checksum algorithm="SHA256">118A11E7C65B91CC22DB128B218DFB2BB31F822B608FE2672ACC19E6D81E5658</checksum>
+    <checksum algorithm="SHA256">C856724BA0EFCAD41115146A99C3FFC4CEAB720A6F610F0F64DB220FB5401191</checksum>
 </item>

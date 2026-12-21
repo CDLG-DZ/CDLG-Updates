@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <item>
-    <version>1.3.17</version>
-    <url>https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v1.3.17/LOGI-COM_v1.3.17.zip</url>
+    <version>1.3.18</version>
+    <url>https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v1.3.18/LOGI-COM_v1.3.18.zip</url>
     <changelog>https://cdlg-dz.github.io/CDLG-Updates/changelog.html</changelog>
     <mandatory>false</mandatory>
-    <checksum algorithm="SHA256">729C98860166F6F24038C34A3105843F9551EEC79251B7B966D6D2F7BFC5CFF5</checksum>
+    <checksum algorithm="SHA256">37E477D8747064AE7C5E87364DCF2573358EA7DD44C05F3CA57CBDDCA8E589D6</checksum>
 </item>

@@ -1,36 +1,33 @@
 ======================================================================
-                  LOGI COM - NOTES DE MISE À JOUR v1.3.18
+                  LOGI COM - NOTES DE MISE À JOUR v1.3.19
 ======================================================================
 
-Cette version 1.3.18 enrichit LOGI COM avec une nouvelle collection
-complète de modèles d'impression Vente intégrant la situation du
-compte client en temps réel :
+Cette version 1.3.19 renforce et harmonise la gestion complète des
+taxes spécifiques et parafiscales sur les Ventes et les Achats :
 
 ----------------------------------------------------------------------
-🚀 NOUVEAUTÉS & AMÉLIORATIONS (v1.3.18)
+🚀 NOUVEAUTÉS & AMÉLIORATIONS (v1.3.19)
 ----------------------------------------------------------------------
-• 7 nouveaux modèles d'impression Vente avec solde client
-  (style Anthracite Rouge) :
-  - Facture Client 02 (Avec Solde)
-  - Bon De Livraison 02 (Avec Solde)
-  - Bon De Route 02 (Avec Solde)
-  - Avoir Client 02 (Avec Solde)
-  - Retour Client 02 (Avec Solde)
-  - Bon De Commande 02 (Avec Solde)
-  - Devis Proforma 02 (Avec Solde)
-• Situation du compte client actualisée en temps réel :
-  - Affichage clair de l'Ancien Solde, du Règlement / Versement
-    lié au document et du Nouveau Solde.
-  - Calcul dynamique toujours exact même après modification d'un
-    document antérieur.
-• Précision comptable renforcée et affichage intelligent :
-  - Prise en compte automatique des règles de gestion de chaque
-    type de document pour la cohérence des soldes clients.
-  - Masquage automatique de l'encadré de solde sur les documents
-    sans impact sur le compte client.
-• Déploiement non destructif :
-  - Vos modèles d'impression personnalisés existants sont
-    intégralement préservés.
+• Suivi continu des Taxes Spécifiques (Ventes & Achats) :
+  - Continuité et précision renforcées des taxes spécifiques et
+    parafiscales lors de la consultation, de la réouverture et de la
+    mise à jour de tous vos documents commerciaux.
+• Reprise automatique en transformation d'Achat :
+  - Vos taxes spécifiques sont automatiquement reconduites lors de la
+    transformation d'un bon de commande ou bon de réception en facture
+    d'achat.
+• Impressions Achats enrichies :
+  - Intégration automatique du détail et des totaux des taxes
+    spécifiques (soumises à TVA et hors TVA) dans l'impression de vos
+    documents d'achat, à l'image des ventes.
+• Nouvelles colonnes dans les listes Ventes et Achats :
+  - Trois nouvelles colonnes numériques disponibles depuis la Liste
+    des colonnes : Taxes spéc. (TVA), Taxes spéc. (H.TVA) et Total
+    Taxes spéc., avec totaux automatiques en pied de tableau, tri,
+    filtrage et export Excel.
+• Préservation intégrale des mises en page :
+  - Les nouvelles colonnes s'ajoutent directement dans votre sélecteur
+    sans modifier vos dispositions personnalisées enregistrées.
 
 ----------------------------------------------------------------------
 ⚡ SÉCURITÉ & PERFORMANCES

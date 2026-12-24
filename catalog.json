@@ -59,12 +59,12 @@
       "id": "logi-g50",
       "name": "LOGI-G50",
       "tagline": "Déclarations Fiscales Mensuelles G50",
-      "version": "1.0.0",
-      "downloadUrl": "https://github.com/VOTRE-ORG/CDLG-Releases/releases/download/logi-g50-v1.0.0/LOGI-G50_Client.zip",
-      "sha256": "",
-      "sizeMb": 0,
+      "version": "1.0.8",
+      "downloadUrl": "https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v1.0.8-g50/LOGI-G50_Full_v1.0.8.zip",
+      "sha256": "76190FC2D9AC31B556B98EBBA5731485E54894431DABA7D05B8E959821548D4F",
+      "sizeMb": 84.4,
       "requiresSql": true,
-      "exeName": "LOGI-G50.exe",
+      "exeName": "LOGI_G50.exe",
       "installSubDir": "LOGI-G50",
       "accentColor": "#7C3AED"
     }

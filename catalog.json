@@ -67,6 +67,19 @@
       "exeName": "LOGI_G50.exe",
       "installSubDir": "LOGI-G50",
       "accentColor": "#7C3AED"
+    },
+    {
+      "id": "logi-backup",
+      "name": "LOGI-BACKUP",
+      "tagline": "Sauvegardes Centralisées Automatiques (Gamme CDLG)",
+      "version": "1.0.0",
+      "downloadUrl": "https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v1.0.0-backup/LOGI-BACKUP_Full_v1.0.0.zip",
+      "sha256": "84319E7B50699EB1F85D26381D2CD583A2F2B312E2074F4E635C841ACFBDA072",
+      "sizeMb": 0.1,
+      "requiresSql": true,
+      "exeName": "LOGI-Backup.exe",
+      "installSubDir": "LOGI-BACKUP",
+      "accentColor": "#0F766E"
     }
   ]
 }

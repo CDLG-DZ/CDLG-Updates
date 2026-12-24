@@ -1,0 +1,72 @@
+{
+  "catalogVersion": "1.0",
+  "updatedAt": "2026-12-24",
+  "catalogRemoteUrl": "https://raw.githubusercontent.com/CDLG-DZ/CDLG-Updates/main/catalog.json",
+  "apps": [
+    {
+      "id": "logi-paie",
+      "name": "LOGI-PAIE",
+      "tagline": "Paie & Ressources Humaines (Algérie)",
+      "version": "1.0.13",
+      "downloadUrl": "https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v1.0.13-paie/LOGI-PAIE_Full_v1.0.13.zip",
+      "sha256": "4F37258A1C4020B8270BCC8F5039633707F135F610DF33B038713F76E7A4D766",
+      "sizeMb": 111.1,
+      "requiresSql": true,
+      "exeName": "Paie.exe",
+      "installSubDir": "LOGI-PAIE",
+      "accentColor": "#DC2626"
+    },
+    {
+      "id": "logi-compta",
+      "name": "LOGI-COMPTA",
+      "tagline": "Comptabilité Générale & Analytique",
+      "version": "1.0.0",
+      "downloadUrl": "https://github.com/VOTRE-ORG/CDLG-Releases/releases/download/logi-compta-v1.0.0/LOGI-COMPTA_Client.zip",
+      "sha256": "",
+      "sizeMb": 0,
+      "requiresSql": true,
+      "exeName": "LOGI-COMPTA.exe",
+      "installSubDir": "LOGI-COMPTA",
+      "accentColor": "#059669"
+    },
+    {
+      "id": "logi-com",
+      "name": "LOGI-COM",
+      "tagline": "Gestion Commerciale ERP (Ventes, Stocks, Achats)",
+      "version": "1.0.0",
+      "downloadUrl": "https://github.com/VOTRE-ORG/CDLG-Releases/releases/download/logi-com-v1.0.0/LOGI-COM_Client.zip",
+      "sha256": "",
+      "sizeMb": 0,
+      "requiresSql": true,
+      "exeName": "LOGI-COM.exe",
+      "installSubDir": "LOGI-COM",
+      "accentColor": "#D97706"
+    },
+    {
+      "id": "logi-basma",
+      "name": "LOGI-BASMA",
+      "tagline": "Gestion de Pointage & Pointeuses",
+      "version": "1.0.0",
+      "downloadUrl": "https://github.com/VOTRE-ORG/CDLG-Releases/releases/download/logi-basma-v1.0.0/LOGI-BASMA_Client.zip",
+      "sha256": "",
+      "sizeMb": 0,
+      "requiresSql": true,
+      "exeName": "LOGI-BASMA.exe",
+      "installSubDir": "LOGI-BASMA",
+      "accentColor": "#2563EB"
+    },
+    {
+      "id": "logi-g50",
+      "name": "LOGI-G50",
+      "tagline": "Déclarations Fiscales Mensuelles G50",
+      "version": "1.0.0",
+      "downloadUrl": "https://github.com/VOTRE-ORG/CDLG-Releases/releases/download/logi-g50-v1.0.0/LOGI-G50_Client.zip",
+      "sha256": "",
+      "sizeMb": 0,
+      "requiresSql": true,
+      "exeName": "LOGI-G50.exe",
+      "installSubDir": "LOGI-G50",
+      "accentColor": "#7C3AED"
+    }
+  ]
+}

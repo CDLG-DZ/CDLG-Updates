@@ -1,39 +1,44 @@
 ======================================================================
-                  LOGI COM - NOTES DE MISE À JOUR v1.3.20
+                  LOGI COM - NOTES DE MISE À JOUR v1.3.21
 ======================================================================
 
-Cette version 1.3.20 apporte une modernisation majeure du module
-Trésorerie ainsi qu'un nouvel état professionnel Grand Livre Tiers :
+Cette version 1.3.21 introduit le nouvel Assistant de Clôture
+d'Exercice ERP et renforce la précision chronologique de la situation
+du compte client sur vos impressions de vente :
 
 ----------------------------------------------------------------------
-NOUVEAUTÉS & FONCTIONNALITÉS MÉTIER (v1.3.20)
+NOUVEAUTÉS & FONCTIONNALITÉS MÉTIER (v1.3.21)
 ----------------------------------------------------------------------
-• Nouvel état Grand Livre Tiers (Impression & Excel) :
-  - Accessible depuis État Soldes Des Tiers et le Journal des Recettes
-    & Dépenses, avec choix de période, suivi chronologique des factures
-    et règlements (espèces, chèques, banque), solde cumulé ligne par
-    ligne, synthèse financière complète, observation facultative et zone
-    de signatures.
-• Nouveau Journal des Recettes & Dépenses (Version 2) :
-  - Pilotage de trésorerie modernisé avec indicateurs instantanés
-    (Encaissements, Décaissements, Solde Net et alertes contextuelles
-    portefeuille / impayés), filtres par période et critères avancés,
-    gestion rapide des statuts, verrouillage sécurisé, impression dédiée
-    et export Excel autonome.
-• Délettrage simplifié & pièces jointes étendues :
-  - Suppression sécurisée en une seule confirmation d'un règlement lié
-    à des factures (avec délettrage automatique), et archivage complet
-    des justificatifs (scanner, PDF, images et documents Word / Excel)
-    avec actualisation immédiate du compteur.
+• Nouvel Assistant de Clôture d'Exercice ERP :
+  - Accompagnement guidé complet pour préparer et exécuter le passage
+    au nouvel exercice avec simulation préalable, contrôles d'intégrité
+    automatiques et réconciliation post-clôture garantissant l'exactitude
+    des soldes initiaux des tiers, des quantités et valeurs de stock
+    (toutes natures de produits stockés incluses) et des soldes de
+    trésorerie, accompagnés d'un procès-verbal exportable vers Excel.
+• Situation de compte client synchronisée sur les impressions Ventes :
+  - Alignement chronologique de haute précision entre le Grand Livre
+    Tiers et l'encadré Ancien Solde / Règlement / Nouveau Solde sur vos
+    bons de livraison, factures et documents de vente, même lors de
+    plusieurs factures et plusieurs règlements enregistrés au cours
+    d'une même journée.
+• Prise en compte intégrale des versements clients :
+  - Affichage fidèle du montant réellement encaissé sur vos impressions
+    de vente — y compris lorsqu'un règlement couvre simultanément la
+    facture du jour et un reliquat d'ancien solde — pour une lecture
+    claire et transparente par vos clients.
 
 ----------------------------------------------------------------------
-ERGONOMIE, AFFICHAGE & CONFORT (v1.3.20)
+ERGONOMIE, AFFICHAGE & CONFORT (v1.3.21)
 ----------------------------------------------------------------------
-• Interface bilingue Français / Arabe (FR / عربي) & guide intégré (F1).
-• Barre d'actions hiérarchisée et tableau lisible sans défilement
-  horizontal par défaut, avec panneau de détails repliable.
-• Mise en page institutionnelle professionnelle des impressions et
-  exports Excel avec formules automatiques de solde cumulé.
+• Assistant de clôture bilingue (FR / عربي) avec aide intégrée (F1) :
+  - Navigation fluide par étapes, recherche instantanée dans les
+    tableaux de contrôle (Tiers, Stocks, Trésorerie), totaux
+    automatiques et export Excel en un clic.
+• Actualisation automatique des modèles d'impression Ventes :
+  - Mise à niveau fluide de la collection de modèles Avec Solde —
+    Anthracite Rouge tout en préservant intégralement vos modèles
+    personnalisés existants.
 
 ----------------------------------------------------------------------
 SÉCURITÉ & INTÉGRITÉ

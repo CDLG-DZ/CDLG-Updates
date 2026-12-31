@@ -1,38 +1,44 @@
 ======================================================================
-                  LOGI COM - NOTES DE MISE À JOUR v1.3.19
+                  LOGI COM - NOTES DE MISE À JOUR v1.3.20
 ======================================================================
 
-Cette version 1.3.19 renforce et harmonise la gestion complète des
-taxes spécifiques et parafiscales sur les Ventes et les Achats :
+Cette version 1.3.20 apporte une modernisation majeure du module
+Trésorerie ainsi qu'un nouvel état professionnel Grand Livre Tiers :
 
 ----------------------------------------------------------------------
-🚀 NOUVEAUTÉS & AMÉLIORATIONS (v1.3.19)
+NOUVEAUTÉS & FONCTIONNALITÉS MÉTIER (v1.3.20)
 ----------------------------------------------------------------------
-• Suivi continu des Taxes Spécifiques (Ventes & Achats) :
-  - Continuité et précision renforcées des taxes spécifiques et
-    parafiscales lors de la consultation, de la réouverture et de la
-    mise à jour de tous vos documents commerciaux.
-• Reprise automatique en transformation d'Achat :
-  - Vos taxes spécifiques sont automatiquement reconduites lors de la
-    transformation d'un bon de commande ou bon de réception en facture
-    d'achat.
-• Impressions Achats enrichies :
-  - Intégration automatique du détail et des totaux des taxes
-    spécifiques (soumises à TVA et hors TVA) dans l'impression de vos
-    documents d'achat, à l'image des ventes.
-• Nouvelles colonnes dans les listes Ventes et Achats :
-  - Trois nouvelles colonnes numériques disponibles depuis la Liste
-    des colonnes : Taxes spéc. (TVA), Taxes spéc. (H.TVA) et Total
-    Taxes spéc., avec totaux automatiques en pied de tableau, tri,
-    filtrage et export Excel.
-• Préservation intégrale des mises en page :
-  - Les nouvelles colonnes s'ajoutent directement dans votre sélecteur
-    sans modifier vos dispositions personnalisées enregistrées.
+• Nouvel état Grand Livre Tiers (Impression & Excel) :
+  - Accessible depuis État Soldes Des Tiers et le Journal des Recettes
+    & Dépenses, avec choix de période, suivi chronologique des factures
+    et règlements (espèces, chèques, banque), solde cumulé ligne par
+    ligne, synthèse financière complète, observation facultative et zone
+    de signatures.
+• Nouveau Journal des Recettes & Dépenses (Version 2) :
+  - Pilotage de trésorerie modernisé avec indicateurs instantanés
+    (Encaissements, Décaissements, Solde Net et alertes contextuelles
+    portefeuille / impayés), filtres par période et critères avancés,
+    gestion rapide des statuts, verrouillage sécurisé, impression dédiée
+    et export Excel autonome.
+• Délettrage simplifié & pièces jointes étendues :
+  - Suppression sécurisée en une seule confirmation d'un règlement lié
+    à des factures (avec délettrage automatique), et archivage complet
+    des justificatifs (scanner, PDF, images et documents Word / Excel)
+    avec actualisation immédiate du compteur.
 
 ----------------------------------------------------------------------
-⚡ SÉCURITÉ & PERFORMANCES
+ERGONOMIE, AFFICHAGE & CONFORT (v1.3.20)
 ----------------------------------------------------------------------
-• Signature d'intégrité par scellement cryptographique SHA-256.
+• Interface bilingue Français / Arabe (FR / عربي) & guide intégré (F1).
+• Barre d'actions hiérarchisée et tableau lisible sans défilement
+  horizontal par défaut, avec panneau de détails repliable.
+• Mise en page institutionnelle professionnelle des impressions et
+  exports Excel avec formules automatiques de solde cumulé.
+
+----------------------------------------------------------------------
+SÉCURITÉ & INTÉGRITÉ
+----------------------------------------------------------------------
+• Signature d'intégrité par empreinte cryptographique SHA-256.
 • Protection renforcée du binaire principal.
 • Préservation intégrale des configurations réseau locales du client.
 

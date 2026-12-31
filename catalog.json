@@ -1,6 +1,6 @@
 {
     "catalogVersion":  "1.0",
-    "updatedAt":  "2026-12-28",
+    "updatedAt":  "2026-12-31",
     "catalogRemoteUrl":  "https://raw.githubusercontent.com/CDLG-DZ/CDLG-Updates/main/catalog.json",
     "apps":  [
                  {
@@ -20,9 +20,9 @@
                      "id":  "logi-compta",
                      "name":  "LOGI-COMPTA",
                      "tagline":  "Comptabilité Générale \u0026 Analytique",
-                     "version":  "2.0.15",
-                     "downloadUrl":  "https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v2.0.15/LOGI-COMPTA_Full_v2.0.15.zip",
-                     "sha256":  "854ACD5601B07FA475B1B750E54B5CFB16FDD876656820F11A35B9C11074435B",
+                     "version":  "2.0.16",
+                     "downloadUrl":  "https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v2.0.16/LOGI-COMPTA_Full_v2.0.16.zip",
+                     "sha256":  "CB1863863F53470667FCAFF67C3C2E9F3376F453BDDF6E842D5CF1C065F1FA29",
                      "sizeMb":  92.6,
                      "requiresSql":  true,
                      "exeName":  "LOGI COMPTA.exe",

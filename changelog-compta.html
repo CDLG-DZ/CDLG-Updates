@@ -203,13 +203,13 @@
         <div class="header-main">
             <!-- Français -->
             <div class="lang-fr">
-                <span class="badge">Mise à jour v2.0.15</span>
+                <span class="badge">Mise à jour v2.0.16</span>
                 <h1>LOGI COMPTA — Notes de Version</h1>
                 <p class="subtitle">Comptabilité Générale, États Financiers &amp; Moteur CDLG v2.0</p>
             </div>
             <!-- Arabe -->
             <div class="lang-ar">
-                <span class="badge">تحديث البرنامج v2.0.15</span>
+                <span class="badge">تحديث البرنامج v2.0.16</span>
                 <h1>لوجي كومبتا (LOGI COMPTA) — تفاصيل الإصدار الجديد</h1>
                 <p class="subtitle">المحاسبة العامة، القوائم المالية ونظام CDLG المعتمد v2.0</p>
             </div>
@@ -220,6 +220,64 @@
             <button type="button" class="lang-btn active" id="btn-fr" onclick="setLanguage('fr')">🇫🇷 Français</button>
             <button type="button" class="lang-btn" id="btn-ar" onclick="setLanguage('ar')">🇩🇿 العربية</button>
         </div>
+    </div>
+
+    <!-- ========== VERSION 2.0.16 ========== -->
+    <div style="margin: 14px 0 8px 0;">
+        <span class="badge">
+            <span class="lang-fr">Version 2.0.16 — Décembre 2026</span>
+            <span class="lang-ar">الإصدار 2.0.16 — ديسمبر 2026</span>
+        </span>
+    </div>
+
+    <!-- Section 1 : Nouveautés & Fonctionnalités Métier (Vert) -->
+    <div class="card c-green">
+        <div class="card-header-line">
+            <div class="card-title c-green">
+                <span class="lang-fr">✨ Nouveautés &amp; Fonctionnalités Métier</span>
+                <span class="lang-ar">✨ المستجدات والوظائف المحاسبية</span>
+            </div>
+            <span class="legend-tag cat-green">
+                <span class="lang-fr">Saisie, Investissements &amp; Bénéficiaire Effectif</span>
+                <span class="lang-ar">القيود، الاستثمارات والمستفيد الحقيقي</span>
+            </span>
+        </div>
+
+        <ul class="lang-fr">
+            <li><strong>Contrôle d'équilibre en temps réel &amp; travail en réseau fluide :</strong> Nouveau bandeau de suivi d'équilibre en bas de la saisie des écritures (actif en mode groupé comme en mode dégroupé), accompagné d'une fenêtre dédiée <strong>Contrôle d'équilibre (F7)</strong> pour localiser et atteindre en un double-clic toute pièce à équilibrer sur la période, le journal ou l'exercice. En réseau multi-postes, plusieurs collaborateurs travaillent simultanément sur le même dossier sans blocage mutuel.</li>
+            <li><strong>Déclaration du Bénéficiaire Effectif (2026) affinée :</strong> Sélection et impression groupée (FR / AR) alignées avec précision sur les seuils réglementaires (20 % du capital ou des droits de vote et autres critères de contrôle), avec synchronisation automatique des cases à cocher lors de la saisie des pourcentages.</li>
+            <li><strong>Création d'investissement depuis la saisie comptable optimisée :</strong> Pré-remplissage intelligent du champ Fournisseur (dénomination du tiers saisi ou, à défaut, libellé de l'écriture) tout en laissant la Désignation libre pour une saisie directe, et accès immédiat à l'activation de la cession / sortie d'immobilisation.</li>
+        </ul>
+
+        <ul class="lang-ar">
+            <li><strong>مراقبة توازن القيود في الوقت الفعلي وعمل سلس عبر الشبكة :</strong> شريط توازن جديد أسفل شاشة إدخال القيود (يعمل في الوضع المجمّع وغير المجمّع) مع نافذة مخصصة <strong>لمراقبة التوازن (F7)</strong> لتحديد والانتقال بنقرة مزدوجة إلى أي قيد يحتاج إلى موازنة على مستوى الفترة أو اليومية أو السنة المالية، مع عمل متزامن ومريح لعدة مستخدمين على نفس الملف دون أي تعطيل متبادل.</li>
+            <li><strong>تدقيق تصريح المستفيد الحقيقي (2026) :</strong> مواءمة دقيقة لخيارات التحديد والطباعة الجماعية (عربي / فرنسي) مع العتبات القانونية (20% من رأس المال أو حقوق التصويت ومعايير السيطرة الأخرى)، مع مزامنة تلقائية لخانات الاختيار عند إدخال النسب.</li>
+            <li><strong>تحسين إنشاء الاستثمارات انطلاقاً من إدخال القيود :</strong> ملء تلقائي ذكي لحقل المورّد (تسمية المتعامل أو البيان عند عدم تحديد المتعامل) مع إبقاء حقل التسمية فارغاً للإدخال المباشر، وإتاحة فورية لخيار التنازل وإخراج الأصول.</li>
+        </ul>
+    </div>
+
+    <!-- Section 2 : Ergonomie, Affichage & Confort (Bleu) -->
+    <div class="card c-blue">
+        <div class="card-header-line">
+            <div class="card-title c-blue">
+                <span class="lang-fr">⚡ Ergonomie, Affichage &amp; Confort</span>
+                <span class="lang-ar">⚡ السلاسة، العرض وراحة الاستخدام</span>
+            </div>
+            <span class="legend-tag cat-blue">
+                <span class="lang-fr">Confort visuel &amp; Navigation</span>
+                <span class="lang-ar">راحة العرض والتنقل</span>
+            </span>
+        </div>
+
+        <ul class="lang-fr">
+            <li><strong>Repérage visuel doux et navigation directe :</strong> Mise en évidence sobre des lignes et des totaux en écart dans la grille de saisie (adaptée aux thèmes clairs et sombres), avec bouton d'accès rapide vers la pièce concernée.</li>
+            <li><strong>Ouverture plus rapide des nouvelles fiches d'investissement :</strong> Curseur positionné directement sur la Désignation dès l'ouverture et panneau Cession / Sortie parfaitement aligné.</li>
+        </ul>
+
+        <ul class="lang-ar">
+            <li><strong>تمييز بصري مريح وتنقل مباشر :</strong> إبراز هادئ للأسطر والمجاميع غير المتوازنة داخل جدول القيود (متوافق مع السمات الفاتحة والداكنة) مع زر للانتقال السريع إلى القيد المعني.</li>
+            <li><strong>فتح أسرع لبطاقات الاستثمار الجديدة :</strong> تموضع تلقائي للمؤشر مباشرة على حقل التسمية عند الفتح مع تنسيق متكامل لقسم التنازل والإخراج.</li>
+        </ul>
     </div>
 
     <!-- ========== VERSION 2.0.15 ========== -->

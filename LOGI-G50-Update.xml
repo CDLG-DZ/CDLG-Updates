@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <item>
-    <version>1.0.8</version>
-    <url>https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v1.0.8-g50/LOGI-G50_v1.0.8.zip</url>
+    <version>1.0.9</version>
+    <url>https://github.com/CDLG-DZ/CDLG-Updates/releases/download/v1.0.9-g50/LOGI-G50_v1.0.9.zip</url>
     <changelog>https://cdlg-dz.github.io/CDLG-Updates/changelog-g50.html</changelog>
     <mandatory>false</mandatory>
-    <checksum algorithm="SHA256">5CEEE20A874F2BED194E330C67A20D7CE539D675A7ACC56629FCBCE1B261CEAA</checksum>
+    <checksum algorithm="SHA256">A746D2C4CEABC9D6BBBF8D0FD7C9555EFD837845D58404ECA3DD7E3A8B8D6DBE</checksum>
 </item>
